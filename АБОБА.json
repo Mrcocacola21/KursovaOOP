@@ -1,0 +1,37 @@
+{
+  "Name": "Default Institution",
+  "Groups": [
+    {
+      "GroupName": "КН-723",
+      "Students": [
+        {
+          "FirstName": "IVAN",
+          "LastName": "MAKARENKO",
+          "StudentId": "87432"
+        },
+        {
+          "FirstName": "OLEG",
+          "LastName": "GGGG",
+          "StudentId": "6666"
+        }
+      ],
+      "AdditionalInfo": "Additional Info"
+    },
+    {
+      "GroupName": "КН-1223в",
+      "Students": [
+        {
+          "FirstName": "Sergei",
+          "LastName": "Taranenko",
+          "StudentId": "7777"
+        },
+        {
+          "FirstName": "RanName",
+          "LastName": "Zeroth",
+          "StudentId": "1"
+        }
+      ],
+      "AdditionalInfo": "Additional Info"
+    }
+  ]
+}

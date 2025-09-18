@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "AvmlUMBsAL0=",
+  "success": true,
+  "projectFilePath": "C:\\codes\\c#\\kursova\\Kursova.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Maksim\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

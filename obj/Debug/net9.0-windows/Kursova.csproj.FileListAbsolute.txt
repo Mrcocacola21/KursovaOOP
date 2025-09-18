@@ -1,0 +1,17 @@
+C:\codes\C#\Kursova\bin\Debug\net9.0-windows\Kursova.exe
+C:\codes\C#\Kursova\bin\Debug\net9.0-windows\Kursova.deps.json
+C:\codes\C#\Kursova\bin\Debug\net9.0-windows\Kursova.runtimeconfig.json
+C:\codes\C#\Kursova\bin\Debug\net9.0-windows\Kursova.dll
+C:\codes\C#\Kursova\bin\Debug\net9.0-windows\Kursova.pdb
+C:\codes\C#\Kursova\bin\Debug\net9.0-windows\Newtonsoft.Json.dll
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.csproj.AssemblyReference.cache
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.GeneratedMSBuildEditorConfig.editorconfig
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.AssemblyInfoInputs.cache
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.AssemblyInfo.cs
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.csproj.CoreCompileInputs.cache
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.csproj.Up2Date
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.dll
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\refint\Kursova.dll
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.pdb
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\Kursova.genruntimeconfig.cache
+C:\codes\C#\Kursova\obj\Debug\net9.0-windows\ref\Kursova.dll
